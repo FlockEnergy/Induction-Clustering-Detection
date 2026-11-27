@@ -65,8 +65,6 @@ Likely technical limitation: many features are indirect proxies. Other appliance
 6. Evaluate precision/recall trade-offs and generalisation on a separate final holdout if available.
 
 
-```
-
 ## Running the current script
 Install dependencies in a project environment (pandas, numpy, scikit-learn; any other imports are listed in the script). Then run with your actual input paths:
 
