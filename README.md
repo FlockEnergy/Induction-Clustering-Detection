@@ -64,14 +64,7 @@ Likely technical limitation: many features are indirect proxies. Other appliance
 5. Explore alternatives to KMeans only as reviewed/approved experiments; preserve the assigned two-stage chain as the baseline workflow.
 6. Evaluate precision/recall trade-offs and generalisation on a separate final holdout if available.
 
-## Repository structure
-```text
-.
-├── README.md
-├── code/
-│   └── household_induction_investigation_v2.py
-└── docs/
-    └── Induction_Clustering_Stagewise_Work_Document.docx
+
 ```
 
 ## Running the current script
